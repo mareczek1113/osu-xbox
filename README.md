@@ -174,6 +174,20 @@ The application and adapted framework are running in the Xbox environment using 
 
 The project targets Xbox Series X|S, with Series X testing still to be completed.
 
+## **Performance Testing**
+
+osu! Xbox has also been tested on an **Xbox One** by an independent user, with the game reportedly running at **100 FPS**.
+
+This is an exciting compatibility milestone, showing that the project may be capable of running on hardware beyond the original Xbox Series X|S target.
+
+| Platform | Test result |
+|---|---|
+| Xbox Series S | Working |
+| Xbox Series X | Testing not yet verified |
+| Xbox One | Tested by a user — 100 FPS reported |
+
+*Note: Xbox One testing was performed independently and has not yet been officially verified by the project developer.*
+
 ### **Input**
 
 Controller pointer movement, menu navigation and controller-based gameplay are working.

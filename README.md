@@ -19,7 +19,7 @@ An unofficial port bringing osu!lazer to Xbox Series X|S using UWP technologies.
 
 **The first public release is now available!**
 
-The full game is running on Xbox Series S, with graphics, audio, controller pointer support, menu navigation, controller-based gameplay, USB mouse support, a launcher with update checks, and beatmap and skin importing working.
+The full game is running on Xbox Series S and Xbox Series X, with graphics, audio, controller pointer support, menu navigation, controller-based gameplay, USB mouse support, a launcher with update checks, and beatmap and skin importing working.
 
 **[Download the latest release](https://github.com/mareczek1113/osu-xbox/releases)**
 
@@ -33,13 +33,11 @@ osu! Xbox is an independent project bringing [osu!lazer](https://github.com/ppy/
 
 The project adapts osu!'s existing codebase and framework to work within an Xbox environment using UWP.
 
-The full game is running on Xbox Series S, with graphics rendering and audio playback working.
-
-Xbox Series X is also a target platform, with compatibility testing still to be completed.
+The full game is running on both Xbox Series S and Xbox Series X, with graphics rendering and audio playback working.
 
 Beatmaps and skins can be imported through Xbox Device Portal, and beatmaps can also be downloaded inside the app from the launcher's Import screen.
 
-**Current milestone:** The first public release is available. osu!lazer runs on Xbox Series S with graphics, audio, controller input, USB mouse support, a launcher, and beatmap and skin importing working.
+**Current milestone:** The first public release is available. osu!lazer runs on Xbox Series X|S with graphics, audio, controller input, USB mouse support, a launcher, and beatmap and skin importing working.
 
 ## **Testing and Bug Reports**
 
@@ -101,8 +99,10 @@ LocalAppData
 | Beatmap download in the launcher | Working |
 | Skin importing (Device Portal) | Working |
 | USB mouse | Working |
+| Xbox Series S testing | Tested |
+| Xbox Series X testing | Tested |
+| Xbox One testing | Tested by a user |
 | First public release | Available |
-| Xbox Series X testing | Not yet verified |
 
 **Status key**
 
@@ -162,7 +162,7 @@ Skins are imported through Xbox Device Portal, see below.
 
 ### **Graphics**
 
-The Xbox graphics implementation is working, allowing osu!lazer to render on Xbox Series S.
+The Xbox graphics implementation is working, allowing osu!lazer to render on Xbox Series S and Xbox Series X.
 
 ### **Audio**
 
@@ -172,21 +172,23 @@ Audio playback is working on Xbox, allowing the game to produce sound through it
 
 The application and adapted framework are running in the Xbox environment using UWP.
 
-The project targets Xbox Series X|S, with Series X testing still to be completed.
+The project targets Xbox Series X|S, and both consoles have now been tested successfully.
 
 ## **Performance Testing**
 
-osu! Xbox has also been tested on an **Xbox One** by an independent user, with the game reportedly running at **100 FPS**.
-
-This is an exciting compatibility milestone, showing that the project may be capable of running on hardware beyond the original Xbox Series X|S target.
+osu! Xbox has been tested across multiple Xbox consoles, with impressive reported performance results.
 
 | Platform | Test result |
 |---|---|
-| Xbox Series S | Working |
-| Xbox Series X | Testing not yet verified |
-| Xbox One | Tested by a user — 100 FPS reported |
+| Xbox Series S | Tested — working |
+| Xbox Series X | Tested — approximately 500–600 FPS in-game |
+| Xbox One | Tested by an independent user — approximately 100 FPS |
 
-*Note: Xbox One testing was performed independently and has not yet been officially verified by the project developer.*
+The Xbox Series X performance test achieved around **500–600 FPS in-game**, demonstrating the performance potential of the port on newer Xbox hardware.
+
+The Xbox One test was performed independently by another user and reportedly achieved around **100 FPS**.
+
+*Note: FPS figures are reported test results and may vary depending on gameplay situations and testing conditions.*
 
 ### **Input**
 

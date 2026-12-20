@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="https://github.com/ppy/osu/blob/master/assets/lazer.png" width="100" alt="osu! logo">
 
@@ -19,7 +19,7 @@ An unofficial port bringing osu!lazer to Xbox Series X|S using UWP technologies.
 
 **The first public release is now available!**
 
-The full game is running on Xbox Series S, with graphics, audio, controller pointer support, menu navigation, controller-based gameplay, beatmap importing and skin importing working.
+The full game is running on Xbox Series S, with graphics, audio, controller pointer support, menu navigation, controller-based gameplay, USB mouse support, a launcher with update checks, and beatmap and skin importing working.
 
 **[Download the latest release](https://github.com/mareczek1113/osu-xbox/releases)**
 
@@ -37,9 +37,9 @@ The full game is running on Xbox Series S, with graphics rendering and audio pla
 
 Xbox Series X is also a target platform, with compatibility testing still to be completed.
 
-Beatmap and skin importing are working through Xbox Device Portal.
+Beatmaps and skins can be imported through Xbox Device Portal, and beatmaps can also be downloaded inside the app from the launcher's Import screen.
 
-**Current milestone:** The first public release is available. osu!lazer runs on Xbox Series S with graphics, audio, controller input, beatmap importing and skin importing working.
+**Current milestone:** The first public release is available. osu!lazer runs on Xbox Series S with graphics, audio, controller input, USB mouse support, a launcher, and beatmap and skin importing working.
 
 ## **Testing and Bug Reports**
 
@@ -96,8 +96,11 @@ LocalAppData
 | Framework adaptation | Working |
 | Controller pointer and menus | Working |
 | Controller-based gameplay | Working |
-| Beatmap importing | Working |
-| Skin importing | Working |
+| Launcher and update check | Working |
+| Beatmap importing (Device Portal) | Working |
+| Beatmap download in the launcher | Working |
+| Skin importing (Device Portal) | Working |
+| USB mouse | Working |
 | First public release | Available |
 | Xbox Series X testing | Not yet verified |
 
@@ -134,6 +137,27 @@ Open **Settings → Input → Gamepad (UWP)** to configure controller input.
 
 Controller-based gameplay is working. Further development focuses on polishing input behaviour and ensuring a consistent gameplay experience.
 
+## **Launcher**
+
+When you open osu! Xbox, a small launcher checks for updates first. It then waits for you instead of starting the game on its own.
+
+| Button | What it does |
+|---|---|
+| Play | Starts the game |
+| Import | Opens the import screen, see below |
+| Update | Only shown when a newer version is available |
+
+### **Importing beatmaps from the launcher**
+
+1. Select **Import**.
+2. Paste a beatmap link, or just the beatmap set number, for example `https://osu.ppy.sh/beatmapsets/123456`.
+3. Select **Download**.
+4. Go back (**B**) and select **Play**. Downloaded beatmaps are imported when the game starts.
+
+Downloads come from public beatmap mirrors, because the official osu! website needs a login for downloads. The list of mirrors can be edited in `LocalState\beatmap-mirrors.txt`.
+
+Skins are imported through Xbox Device Portal, see below.
+
 ## **Technical Development**
 
 ### **Graphics**
@@ -154,9 +178,9 @@ The project targets Xbox Series X|S, with Series X testing still to be completed
 
 Controller pointer movement, menu navigation and controller-based gameplay are working.
 
-Development is focused on polishing the remaining input behaviour.
+A USB mouse works alongside the controller. The Xbox does not let UWP apps switch on native mouse input, so this is a workaround that follows the console's own pointer and keeps the controller cursor in sync with it, rather than true native mouse support. The mouse has its own speed setting under **Settings → Input**.
 
-Native mouse support is not currently implemented because of the limitations of the existing UWP-specific input implementation.
+Development is focused on polishing the remaining input behaviour.
 
 ### **Beatmaps and skins**
 
@@ -230,3 +254,10 @@ LocalAppData
     └── LocalState
         └── Import
 ```
+
+### **3. Add your files**
+
+1. Upload your `.osz` beatmap files and `.osk` skin files into the **Import** folder.
+2. Start osu! Xbox. Everything in the folder is imported when the game starts.
+
+You can also download beatmaps without a PC from the launcher's **Import** screen, see the Launcher section above.

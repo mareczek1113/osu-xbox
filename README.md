@@ -130,16 +130,6 @@ Open **Settings → Input → Gamepad (UWP)** to configure controller input.
 - **Menu button pauses:** Also sends Escape, which pauses a beatmap and goes back in menus.
 - **Menu scroll speed and stick deadzone:** Adjust menu scrolling and stick sensitivity.
 
-### **Mouse support limitation**
-
-Native mouse support is not currently available in this port.
-
-The current implementation uses UWP-specific input handling. The way input is currently implemented does not provide the mouse functionality needed by osu!lazer.
-
-Adding mouse support would require a different input implementation and additional platform-specific work.
-
-For now, controller input is the primary way to navigate and play osu! Xbox.
-
 ### **Controller-based gameplay**
 
 Controller-based gameplay is working. Further development focuses on polishing input behaviour and ensuring a consistent gameplay experience.

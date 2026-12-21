@@ -38,6 +38,40 @@ Beatmaps and skins can be imported through Xbox Device Portal, and beatmaps can 
 
 **Current milestone:** The first public release is available. osu!lazer runs on Xbox Series X|S with graphics, audio, controller input, USB mouse support, a launcher, and beatmap and skin importing working.
 
+## **Installation**
+
+**[Download osu! Xbox from the GitHub Releases page](https://github.com/mareczek1113/osu-xbox/releases)**
+
+The first public release is available. Download the installation package attached to the latest release.
+
+### **Installation guide**
+
+**1. Set up Xbox Developer Mode**
+
+Enable Developer Mode on your Xbox Series X|S.
+
+Follow this tutorial for help:
+
+[Watch the Xbox Developer Mode setup tutorial](https://www.youtube.com/watch?v=ABdUwiBK1s0)
+
+**2. Download the release**
+
+- Open the [osu! Xbox Releases page](https://github.com/mareczek1113/osu-xbox/releases).
+- Open the latest release.
+- Download the installation package attached to it.
+
+**3. Install osu! Xbox**
+
+- Open Xbox Device Portal in a browser on your PC.
+- Connect to your Xbox.
+- Upload the downloaded installation package through Xbox Device Portal.
+- Install the package on your Xbox.
+- Set uwp from app to game.
+
+**4. Launch osu! Xbox**
+
+Once installed, launch osu! Xbox from your Xbox Developer Mode environment.
+
 ## **Testing and Bug Reports**
 
 Testing is now greatly appreciated!
@@ -207,39 +241,6 @@ Supported import file types:
 - `.osk` — Skin packages.
 
 See the importing guide below for instructions.
-
-## **Installation**
-
-**[Download osu! Xbox from the GitHub Releases page](https://github.com/mareczek1113/osu-xbox/releases)**
-
-The first public release is available. Download the installation package attached to the latest release.
-
-### **Installation guide**
-
-**1. Set up Xbox Developer Mode**
-
-Enable Developer Mode on your Xbox Series X|S.
-
-Follow this tutorial for help:
-
-[Watch the Xbox Developer Mode setup tutorial](https://www.youtube.com/watch?v=ABdUwiBK1s0)
-
-**2. Download the release**
-
-- Open the [osu! Xbox Releases page](https://github.com/mareczek1113/osu-xbox/releases).
-- Open the latest release.
-- Download the installation package attached to it.
-
-**3. Install osu! Xbox**
-
-- Open Xbox Device Portal in a browser on your PC.
-- Connect to your Xbox.
-- Upload the downloaded installation package through Xbox Device Portal.
-- Install the package on your Xbox.
-
-**4. Launch osu! Xbox**
-
-Once installed, launch osu! Xbox from your Xbox Developer Mode environment.
 
 ## **Importing Beatmaps and Skins**
 

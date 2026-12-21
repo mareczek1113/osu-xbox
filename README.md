@@ -142,30 +142,6 @@ LocalAppData
 - **Working:** Feature is functional.
 - **In progress:** Further development or testing is needed.
 
-## **Current Focus: Controller Support**
-
-With the full game running on Xbox and graphics and audio operational, development is focused on polishing controller input.
-
-### **Controller pointer and menus**
-
-With a controller, the Xbox acts as a mouse-driven osu! machine:
-
-| Input | Action |
-|---|---|
-| Left stick (default) | Move the cursor |
-| Right stick (default) | Scroll menus |
-| A | Left click |
-| Left trigger (held) | Precision mode, slows the cursor down |
-| Menu button | Pause while playing, back in menus (can be switched off) |
-| View button | Open the on-screen keyboard when a text box is active |
-
-Open **Settings → Input → Gamepad (UWP)** to configure controller input.
-
-- **Move pointer with right stick:** Swaps the sticks, so the right stick moves the cursor and the left stick scrolls.
-- **Pointer speed, response curve and precision speed:** Adjust cursor movement.
-- **Menu button pauses:** Also sends Escape, which pauses a beatmap and goes back in menus.
-- **Menu scroll speed and stick deadzone:** Adjust menu scrolling and stick sensitivity.
-
 ### **Controller-based gameplay**
 
 Controller-based gameplay is working. Further development focuses on polishing input behaviour and ensuring a consistent gameplay experience.

@@ -220,7 +220,7 @@ See the importing guide below for instructions.
 
 ## **Importing Beatmaps and Skins**
 
-You can import your own beatmaps and skins using Xbox Device Portal without needing to connect a USB drive.
+You can import your own beatmaps and skins using Xbox Device Portal without using the launcher (Best for importing Beatmaps and Skins from PC)
 
 ### **1. Open Xbox Device Portal**
 

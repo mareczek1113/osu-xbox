@@ -10,7 +10,6 @@ An unofficial port bringing osu!lazer to Xbox Series X|S using UWP technologies.
 
 <br>
 
-![Status](https://img.shields.io/badge/STATUS-FIRST_BIG_UPDATE-ff66aa?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/PLATFORM-XBOX_SERIES_X%7CS-ff66aa?style=for-the-badge)
 ![Language](https://img.shields.io/badge/LANGUAGE-C%23-ff66aa?style=for-the-badge)
 ![Project](https://img.shields.io/badge/PROJECT-OSU!LAZER-ff66aa?style=for-the-badge)

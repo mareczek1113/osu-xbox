@@ -18,7 +18,7 @@ An unofficial port bringing osu!lazer to Xbox Series X|S using UWP technologies.
 
 **The first public release is now available!**
 
-The full game is running on Xbox Series S and Xbox Series X, with graphics, audio, controller pointer support, menu navigation, controller-based gameplay, USB mouse support, a launcher with update checks, and beatmap and skin importing working.
+The full game is running on Xbox Series S and Xbox Series X, with graphics, audio, controller pointer support, menu navigation, controller-based gameplay, USB mouse support, a launcher with update checks, beatmap search, backup and restore, and beatmap and skin importing working.
 
 **[Download the latest release](https://github.com/mareczek1113/osu-xbox/releases)**
 
@@ -34,7 +34,7 @@ The project adapts osu!'s existing codebase and framework to work within an Xbox
 
 The full game is running on both Xbox Series S and Xbox Series X, with graphics rendering and audio playback working.
 
-Beatmaps and skins can be imported through Xbox Device Portal, and beatmaps can also be downloaded inside the app from the launcher's Import screen.
+Beatmaps and skins can be imported through Xbox Device Portal, and beatmaps can also be searched for and downloaded inside the app from the launcher's Import screen.
 
 **Current milestone:** The first public release is available. osu!lazer runs on Xbox Series X|S with graphics, audio, controller input, USB mouse support, a launcher, and beatmap and skin importing working.
 
@@ -71,6 +71,16 @@ Follow this tutorial for help:
 **4. Launch osu! Xbox**
 
 Once installed, launch osu! Xbox from your Xbox Developer Mode environment.
+
+### **Updating to a new version**
+
+The app tells you when there is a new release, but you install it yourself:
+
+1. Download the new `-MsId.appx` file from the [Releases page](https://github.com/mareczek1113/osu-xbox/releases) on your PC.
+2. Close osu! on your Xbox.
+3. In Xbox Device Portal, under **My games & apps**, press **Add** and choose the file.
+
+**Do not uninstall the old version first**, or your settings and scores will be deleted.
 
 ## **Testing and Bug Reports**
 
@@ -129,7 +139,9 @@ LocalAppData
 | Controller-based gameplay | Working |
 | Launcher and update check | Working |
 | Beatmap importing (Device Portal) | Working |
-| Beatmap download in the launcher | Working |
+| Beatmap search and download in the launcher | Working |
+| Backup and restore | Working |
+| Menu and gameplay audio filtering | Working |
 | Skin importing (Device Portal) | Working |
 | USB mouse | Working |
 | Xbox Series S testing | Tested |
@@ -153,19 +165,33 @@ When you open osu! Xbox, a small launcher checks for updates first. It then wait
 | Button | What it does |
 |---|---|
 | Play | Starts the game |
-| Import | Opens the import screen, see below |
-| Update | Only shown when a newer version is available |
+| Import | Search for beatmaps or download them from a link, see below |
+| Updates | Shows your version, the latest version and the release notes |
+| Settings | Launcher and app settings, including Backup and restore |
+| History | Shows your play sessions |
+| Quit | Closes the app |
+
+When a new release is out, the launcher shows a message and a QR code that opens the download page. The app does not download or install updates itself.
 
 ### **Importing beatmaps from the launcher**
 
 1. Select **Import**.
-2. Paste a beatmap link, or just the beatmap set number, for example `https://osu.ppy.sh/beatmapsets/123456`.
-3. Select **Download**.
+2. Type a song name, or paste a beatmap link or set number, for example `https://osu.ppy.sh/beatmapsets/123456`.
+3. Select **Search / Download**. If you searched, pick a result to download it.
 4. Go back (**B**) and select **Play**. Downloaded beatmaps are imported when the game starts.
 
-Downloads come from public beatmap mirrors, because the official osu! website needs a login for downloads. The list of mirrors can be edited in `LocalState\beatmap-mirrors.txt`.
+Search and downloads use public beatmap mirrors, because the official osu! website needs a login for downloads. The list of download mirrors can be edited in `LocalState\beatmap-mirrors.txt`.
 
 Skins are imported through Xbox Device Portal, see below.
+
+## **Backup and Restore**
+
+Open **Settings → Backup and restore** in the launcher.
+
+- **Back up now** saves your settings, scores and collections to `LocalState\backups`. Download the `.zip` with Device Portal's File Explorer to keep it safe.
+- To restore, upload the `.zip` into `LocalState\restore`, then press **Restore** twice. The app closes when it finishes.
+
+Beatmaps, skins and replays are not included in backups.
 
 ## **Technical Development**
 
